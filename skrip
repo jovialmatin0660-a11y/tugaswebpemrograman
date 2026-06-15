@@ -1,0 +1,10 @@
+1. Membuat user praktikumadmin dengan UID > 2000, shell /bin/bash, home /home/asisten/praktikumadmin, grup asistenlab.
+2. Mengaktifkan layanan Apache dengan systemctl.
+3. Membuat partisi virtual 500MB menggunakan loop device, fdisk, dan format ext4.
+4. Mount partisi ke /mnt/test dan uji dengan file teks.
+5. Menambahkan konfigurasi fstab agar mount otomatis.
+6. Menambahkan cron job setiap 5 menit untuk menulis log.
+7. Menambahkan cron job backup /var/log ke /backup/log setiap jam 03:00.
+8. Reset password praktikumadmin dengan passwd.
+9. Membuat laporan perangkat penyimpanan dengan lsblk, fdisk -l, df -h, losetup.
+10. Mengaktifkan kembali layanan SSH dan membuka port 22 di firewall.
